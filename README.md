@@ -23,7 +23,7 @@ Filter tahun mengubah pie chart, bar chart, dan ringkasan angka.
 HTML, CSS, JavaScript, Chart.js 4.4.1. Di-deploy dengan Vercel.
 
 ## Link Deployment
-Isi setelah deploy: https://NAMA-PROYEK.vercel.app
+Isi setelah deploy: [https://NAMA-PROYEK.vercel.app](https://dashboard-energi.vercel.app)
 
 ## Screenshot
 Simpan gambar sebagai `screenshot.png` di folder ini.
